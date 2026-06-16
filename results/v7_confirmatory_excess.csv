@@ -1,0 +1,7 @@
+metal,feature,fwd,t,p,n,q
+copper,copper_vol_3m,3,3.033,0.0024,330,0.0144
+lithium,lithium_ret_1m,1,2.112,0.0347,108,0.1041
+platinum,platinum_ret_1m,1,1.294,0.1956,330,0.3002
+cobalt,cobalt_ret_1m,1,1.175,0.2402,195,0.3002
+palladium,palladium_ret_1m,1,1.15,0.2502,330,0.3002
+nickel,nickel_ret_1m,1,0.322,0.7475,291,0.7475

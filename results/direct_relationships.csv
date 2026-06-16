@@ -1,0 +1,22 @@
+metal,instrument,type,description,relationship,corr_same_month,n_months
+copper,COPX,ETF,copper miners ETF,equity,0.82,194
+copper,PICK,ETF,broad miners ETF,equity,0.74,172
+copper,FCX,stock,copper miner,equity,0.64,371
+platinum,SBSW,stock,platinum miner,equity,0.63,160
+copper,TECK,stock,copper miner,equity,0.62,287
+platinum,ANGPY,stock,platinum miner,equity,0.61,293
+platinum,IMPUY,stock,platinum miner,equity,0.59,369
+copper,SCCO,stock,copper miner,equity,0.58,365
+platinum,PICK,ETF,broad miners ETF,equity,0.55,172
+copper,HBM,stock,copper miner,equity,0.52,275
+nickel,XME,ETF,miners ETF,equity,0.48,240
+nickel,VALE,stock,nickel miner,equity,0.44,291
+lithium,SQM,stock,lithium miner,equity,0.28,109
+lithium,ALB,stock,lithium miner,equity,0.26,109
+lithium,SGML,stock,lithium miner,equity,0.26,95
+lithium,LIT,ETF,lithium/battery ETF,equity,0.19,109
+lithium,LAC,stock,lithium miner,equity,0.18,109
+lithium,BATT,ETF,battery metals ETF,equity,0.17,96
+platinum,PPLT,ETF,physical platinum (trivial),physical,0.99,197
+palladium,PALL,ETF,physical palladium (trivial),physical,0.99,197
+copper,CPER,ETF,physical copper (trivial),physical,0.98,175

@@ -1,0 +1,7 @@
+observed_t,perm_p_value,perm_mean_t,perm_95pct_t,n_perm,verdict,label
+2.778,0.01,-0.026,2.001,1000,significant,Li ret_1m → Li basket
+3.015,0.004,-0.002,2.03,1000,significant,Li gap_50d → Li basket
+2.124,0.03,-0.032,1.904,1000,significant,Li gap_200d → Li basket
+-1.541,0.132,0.031,2.007,1000,not significant,Cu vol_3m → Cu basket 3m
+2.043,0.033,0.015,1.837,1000,significant,Cu vol_3m → Cu pure 3m
+3.27,0.008,-0.044,1.992,1000,significant,Li ret_1m → Battery
