@@ -1,0 +1,2 @@
+catalyst_windows_BMP_and_perm_sig,sleeves_with_incremental_event_signal_p<0.10,baseline_book_sharpe_full,enhanced_book_sharpe_full,baseline_book_sharpe_OOS,enhanced_book_sharpe_OOS,enhanced_beats_baseline_OOS,recommendation
+2,1,0.619,0.621,2.247,1.741,False,KEEP BASELINE — event layer validated as a mechanism but does NOT add OOS forecasting alpha; use as confirmation/risk overlay only

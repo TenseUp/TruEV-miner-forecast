@@ -1,0 +1,7 @@
+book,trader,end_capital,return_pct,worst_month_pct,max_drawdown_pct
+baseline,ALPHA,103251,3.3,-7.7,-11.7
+baseline,BETA,93515,-6.5,-10.3,-22.6
+baseline,CHARLIE,97210,-2.8,-9.6,-11.9
+enhanced,ALPHA,111601,11.6,-7.7,-7.7
+enhanced,BETA,101772,1.8,-7.2,-17.6
+enhanced,CHARLIE,93324,-6.7,-9.6,-12.9

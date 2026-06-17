@@ -1,0 +1,3 @@
+book,hist_ann_return_pct,sharpe,expected_1y_return_pct,median_1y_return_pct,pct05_return_pct,pct25_return_pct,pct75_return_pct,pct95_return_pct,prob_losing_year_pct,worst_simulated_year_pct,best_simulated_year_pct,n_simulations
+baseline,7.5,0.62,8.0,7.2,-15.9,-2.2,17.5,34.1,30.0,-45.8,73.5,10000
+enhanced,7.3,0.62,7.6,6.5,-13.3,-2.0,15.9,32.8,31.0,-38.6,73.3,10000
