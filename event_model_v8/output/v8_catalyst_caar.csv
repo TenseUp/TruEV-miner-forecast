@@ -1,0 +1,4 @@
+window,direction,n,caar,median,bmp_t,bmp_p,pos_frac,sign_p,wilcoxon_p,perm_p
+pre,miner,27,0.0227,0.0275,2.171,0.0393,0.704,0.0522,0.0385,0.061
+short,miner,27,0.0228,0.0334,2.168,0.0395,0.667,0.1221,0.0552,0.097
+drift,miner,27,0.0219,0.0242,0.89,0.3815,0.519,1.0,0.5944,0.351

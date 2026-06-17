@@ -1,0 +1,10 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Proprietary / licensed data — NEVER commit (FMP + Truflation)
+truEV supply side signals/
+*.docx
+*.zip
+*.Zone.Identifier
+*:Zone.Identifier

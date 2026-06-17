@@ -1,0 +1,7 @@
+metal,basket,window,n_shocks,q,caar,pos_frac,sign_p,wilcoxon_p,n,perm_p
+copper,copper_pure,drift,983,0.95,0.0226,0.57,0.0,0.0,983,0.0
+lithium,lithium,drift,438,0.95,0.0185,0.541,0.0943,0.0454,438,0.002
+nickel,nickel,drift,739,0.95,0.0066,0.548,0.01,0.0319,739,0.078
+platinum,pgm,drift,1053,0.95,0.0718,0.588,0.0,0.0,1053,0.018
+palladium,pgm,drift,1079,0.95,-0.063,0.555,0.0003,0.0,1079,0.042
+cobalt,cobalt,drift,561,0.95,0.0008,0.526,0.2371,0.4423,561,0.9

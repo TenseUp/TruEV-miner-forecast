@@ -1,0 +1,95 @@
+
+══════════════════════════════════════════════════════════════════════════
+  v8 — loading data (daily for events, monthly for prediction)
+══════════════════════════════════════════════════════════════════════════
+  monthly span: 1988-01-31 -> 2026-06-30 (462 months)
+  catalysts: 38   daily basket history available: 7783 days (copper_pure)
+
+══════════════════════════════════════════════════════════════════════════
+  A: CATALYST EVENT STUDY — directional CAAR (exact+approx dates)
+══════════════════════════════════════════════════════════════════════════
+
+  window  dir       n     CAAR   median   BMP t   BMP p   pos%  sign p  perm p
+  ------- ------ ---- -------- -------- ------- ------- ------ ------- -------
+  pre     miner    27   0.0227   0.0275    2.17  0.0393    70%  0.0522   0.061
+  short   miner    27   0.0228   0.0334    2.17  0.0395    67%  0.1221   0.097
+  drift   miner    27   0.0219   0.0242    0.89  0.3815    52%  1.0000   0.351
+
+══════════════════════════════════════════════════════════════════════════
+  B: PRICE-SHOCK EVENT STUDY — full-history post-shock drift [0,+20]
+══════════════════════════════════════════════════════════════════════════
+
+  metal      basket        n_shocks     CAAR   pos%  sign p  perm p
+  ---------- ------------ --------- -------- ------ ------- -------
+  copper     copper_pure        983   0.0226    57%  0.0000     0.0
+  lithium    lithium            438   0.0185    54%  0.0943   0.002
+  nickel     nickel             739   0.0066    55%  0.0100   0.078
+  platinum   pgm               1053   0.0718    59%  0.0000   0.018
+  palladium  pgm               1079  -0.0630    56%  0.0003   0.042
+  cobalt     cobalt             561   0.0008    53%  0.2371     0.9
+
+══════════════════════════════════════════════════════════════════════════
+  C: INCREMENTAL PREDICTIVE TEST — does the event feature add to baseline?
+══════════════════════════════════════════════════════════════════════════
+
+  sleeve                    base R2  +evt R2     dR2  evt NW t   evt p
+  ------------------------ -------- -------- ------- --------- -------
+  Cu vol_3m -> Cu pure       0.0213   0.0283  0.0070     -1.67  0.0946
+  Li ret_1m -> Battery       0.0943   0.1029  0.0086      0.96  0.3389
+  Pt ret_3m -> PGM           0.0022   0.0023  0.0000     -0.04  0.9690
+  Ni ret_3m -> Ni            0.0036   0.0097  0.0062     -1.33  0.1835
+
+══════════════════════════════════════════════════════════════════════════
+  D: WALK-FORWARD — baseline vs event-enhanced (vol-targeted, costed)
+══════════════════════════════════════════════════════════════════════════
+
+  sleeve                   variant     AnnRet  Sharpe    MaxDD   IC OOS     N
+  ------------------------ --------- -------- ------- -------- -------- -----
+  Cu vol_3m -> Cu pure     baseline    0.0893   0.500  -0.4600   0.1394   332
+  Cu vol_3m -> Cu pure     +event      0.0827   0.463  -0.4522   0.0009   332
+
+  Li ret_1m -> Battery     baseline    0.2667   1.403  -0.1948   0.0116    72
+  Li ret_1m -> Battery     +event      0.2576   1.353  -0.1948   0.0132    72
+
+  Pt ret_3m -> PGM         baseline    0.0389   0.225  -0.6592   0.1207   332
+  Pt ret_3m -> PGM         +event      0.0351   0.203  -0.6893   0.0171   332
+
+  Ni ret_3m -> Ni          baseline    0.0657   0.350  -0.6333  -0.1395   254
+  Ni ret_3m -> Ni          +event      0.0773   0.412  -0.5455  -0.0712   254
+
+
+══════════════════════════════════════════════════════════════════════════
+  E: DEPLOYABLE BOOKS — equal-weight sleeves (baseline vs enhanced)
+══════════════════════════════════════════════════════════════════════════
+
+  book           AnnRet  Sharpe  Sortino    MaxDD     N
+  ------------ -------- ------- -------- -------- -----
+  baseline       0.0751   0.619    0.906  -0.3769   334
+  enhanced       0.0727   0.621    0.973  -0.3613   334
+
+  Dev vs true-OOS split (>=2024-07):
+    baseline   dev Sharpe  0.526  OOS Sharpe  2.247  (OOS n=23)
+    enhanced   dev Sharpe  0.547  OOS Sharpe  1.741  (OOS n=23)
+
+══════════════════════════════════════════════════════════════════════════
+  F: HONEST GRADE CARD
+══════════════════════════════════════════════════════════════════════════
+  catalyst_windows_BMP_and_perm_sig               : 2
+  sleeves_with_incremental_event_signal_p<0.10    : 1
+  baseline_book_sharpe_full                       : 0.619
+  enhanced_book_sharpe_full                       : 0.621
+  baseline_book_sharpe_OOS                        : 2.247
+  enhanced_book_sharpe_OOS                        : 1.741
+  enhanced_beats_baseline_OOS                     : False
+  recommendation                                  : KEEP BASELINE — event layer validated as a mechanism but does NOT add OOS forecasting alpha; use as confirmation/risk overlay only
+
+  READ HONESTLY: the catalyst CAAR (Section A) is a real, sign-correct reaction
+  around exogenous events (BMP t~2.2, immediate [-1,+1]/[0,+5] windows), and
+  price-shock continuation is strong for copper/platinum/lithium (Section B).
+  But that does NOT convert to incremental *monthly forecasting* over the
+  already-validated price features (Sections C/D): the shock information is
+  largely already captured by the momentum/vol features, and catalyst reactions
+  are immediate (no exploitable monthly drift). OOS, the enhanced book does not
+  beat baseline. We therefore keep baseline as deployable and treat the event
+  layer as a validated confirmation/risk overlay — NOT a forced return boost.
+  Reporting a null integration honestly is the correct outcome here.

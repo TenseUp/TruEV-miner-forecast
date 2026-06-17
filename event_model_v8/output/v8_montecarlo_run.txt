@@ -1,0 +1,34 @@
+
+══════════════════════════════════════════════════════════════════════════
+  BASELINE BOOK
+══════════════════════════════════════════════════════════════════════════
+  History: 334 months 1998-08-31 -> 2026-05-31
+  Mean monthly 0.606%, ann vol 11.7%, Sharpe 0.62, hist ann return 7.5%
+  ALPHA    end $103,251  return +3.3%  worst mo -7.7%  maxDD -11.7%
+  BETA     end $93,515  return -6.5%  worst mo -10.3%  maxDD -22.6%
+  CHARLIE  end $97,210  return -2.8%  worst mo -9.6%  maxDD -11.9%
+
+  Monte Carlo (10,000 yrs): expected +8.0%, median +7.2%, 5-95% [-15.9%, +34.1%], P(loss) 30%
+
+══════════════════════════════════════════════════════════════════════════
+  ENHANCED BOOK
+══════════════════════════════════════════════════════════════════════════
+  History: 334 months 1998-08-31 -> 2026-05-31
+  Mean monthly 0.587%, ann vol 11.3%, Sharpe 0.62, hist ann return 7.3%
+  ALPHA    end $111,601  return +11.6%  worst mo -7.7%  maxDD -7.7%
+  BETA     end $101,772  return +1.8%  worst mo -7.2%  maxDD -17.6%
+  CHARLIE  end $93,324  return -6.7%  worst mo -9.6%  maxDD -12.9%
+
+  Monte Carlo (10,000 yrs): expected +7.6%, median +6.5%, 5-95% [-13.3%, +32.8%], P(loss) 31%
+
+══════════════════════════════════════════════════════════════════════════
+  SIDE-BY-SIDE — baseline vs event-enhanced
+══════════════════════════════════════════════════════════════════════════
+  book         hist ann  expected            5-95% band  P(loss)  Sharpe
+  baseline         7.5%      8.0%   [ -15.9%,  34.1%]      30%    0.62
+  enhanced         7.3%      7.6%   [ -13.3%,  32.8%]      31%    0.62
+
+  Event layer delta: expected return -0.4 pp, Sharpe +0.00
+  (positive => event integration improved the simulated distribution)
+
+  Saved: v8_sim_traders.csv, v8_sim_montecarlo.csv
