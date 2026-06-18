@@ -1,0 +1,2 @@
+full_sharpe,se_full,oos_sharpe,se_oos,shrinkage_forward_sharpe,se_shrunk
+0.619,0.191,2.247,0.795,0.708,0.186
