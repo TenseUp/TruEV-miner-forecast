@@ -1,0 +1,2 @@
+catalysts_v9,catalyst_windows_BMP_sig,incremental_features_p<0.10,baseline_full_sharpe,baseline_oos_sharpe,best_approach,best_approach_oos_delta,recommendation
+60,0,1,0.619,2.247,none,0,KEEP BASELINE — no v9 approach adds OOS alpha. Event features validated as mechanism but do not improve monthly forecasts.

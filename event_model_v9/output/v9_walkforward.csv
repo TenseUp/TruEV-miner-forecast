@@ -1,0 +1,21 @@
+sleeve,variant,ann_return,sharpe,max_dd,ic_oos,n
+Cu vol_3m -> Cu pure,baseline,0.0893,0.5,-0.46,0.1394,332
+Cu vol_3m -> Cu pure,A_drift,0.0667,0.375,-0.46,0.053,332
+Cu vol_3m -> Cu pure,B_typed,0.0839,0.47,-0.46,0.1247,332
+Cu vol_3m -> Cu pure,C_spill,0.0839,0.47,-0.46,0.1247,332
+Cu vol_3m -> Cu pure,D_crunch,0.0893,0.5,-0.46,0.1394,332
+Li ret_1m -> Battery,baseline,0.2667,1.403,-0.1948,0.0116,72
+Li ret_1m -> Battery,A_drift,0.2059,1.073,-0.2005,0.0135,72
+Li ret_1m -> Battery,B_typed,0.2875,1.521,-0.1205,0.0084,72
+Li ret_1m -> Battery,C_spill,0.3248,1.738,-0.1001,-0.0001,72
+Li ret_1m -> Battery,D_crunch,0.2667,1.403,-0.1948,0.0116,72
+Pt ret_3m -> PGM,baseline,0.0389,0.225,-0.6592,0.1207,332
+Pt ret_3m -> PGM,A_drift,0.0238,0.138,-0.7275,-0.0767,332
+Pt ret_3m -> PGM,B_typed,0.0451,0.26,-0.6682,-0.0211,332
+Pt ret_3m -> PGM,C_spill,0.0404,0.234,-0.6682,0.119,332
+Pt ret_3m -> PGM,D_crunch,0.0389,0.225,-0.6592,0.1207,332
+Ni ret_3m -> Ni,baseline,0.0657,0.35,-0.6333,-0.1395,254
+Ni ret_3m -> Ni,A_drift,0.0657,0.35,-0.6333,-0.1395,254
+Ni ret_3m -> Ni,B_typed,0.043,0.231,-0.5095,0.0052,254
+Ni ret_3m -> Ni,C_spill,0.0344,0.185,-0.5428,-0.0922,254
+Ni ret_3m -> Ni,D_crunch,0.0657,0.35,-0.6333,-0.1395,254

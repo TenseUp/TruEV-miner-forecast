@@ -1,0 +1,4 @@
+label,n,start,full_sharpe,oos_sharpe,oos_n
+Co ret_3m -> Cobalt,155,2013-05-31,-0.289,0.8,21
+Pt ret_1m -> Broad,424,1991-02-28,0.432,1.374,23
+Cu ret_1m -> Broad,418,1991-08-31,0.474,1.374,23

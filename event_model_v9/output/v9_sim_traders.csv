@@ -1,0 +1,16 @@
+book,trader,end_capital,return_pct,worst_month_pct,max_drawdown_pct
+baseline,ALPHA,103251,3.3,-7.7,-11.7
+baseline,BETA,93515,-6.5,-10.3,-22.6
+baseline,CHARLIE,97210,-2.8,-9.6,-11.9
+A_drift,ALPHA,103197,3.2,-7.7,-11.7
+A_drift,BETA,93518,-6.5,-10.3,-22.6
+A_drift,CHARLIE,97210,-2.8,-9.6,-11.9
+B_typed,ALPHA,101456,1.5,-4.2,-6.1
+B_typed,BETA,90579,-9.4,-10.3,-23.3
+B_typed,CHARLIE,112287,12.3,-2.0,-2.0
+C_spill,ALPHA,101510,1.5,-4.2,-6.1
+C_spill,BETA,90579,-9.4,-10.3,-23.3
+C_spill,CHARLIE,112287,12.3,-2.0,-2.0
+D_crunch,ALPHA,103251,3.3,-7.7,-11.7
+D_crunch,BETA,93515,-6.5,-10.3,-22.6
+D_crunch,CHARLIE,97210,-2.8,-9.6,-11.9
