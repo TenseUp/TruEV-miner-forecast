@@ -1,0 +1,4 @@
+sleeve,sharpe,oos_sharpe,perm_p,n,passes_perm_and_sign
+XS_momentum,0.101,-0.06,0.3067,344,False
+TS_trend,0.288,0.458,0.021,533,True
+Carry_basis,0.259,0.88,0.0825,359,True

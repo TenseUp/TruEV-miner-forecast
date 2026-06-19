@@ -1,0 +1,4 @@
+book,sharpe,max_dd,oos_sharpe,n
+baseline_eqwt,0.619,-0.3769,2.247,334
+v10c_eqwt,0.761,-0.2183,2.024,334
+v10e_eqwt,0.673,-0.2812,2.04,334
